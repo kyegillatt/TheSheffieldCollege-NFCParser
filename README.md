@@ -2,7 +2,7 @@
 
 ## Quick summary
 
-A small utility to extract NFC UIDs from `.nfc` dumps produced by a Flipper Zero. The app focuses on finding and displaying the UID even when other tools do not expose it directly.
+A small tool to extract NFC UIDs from `.nfc` dumps produced by a Flipper Zero. The app focuses on finding and displaying the UID even when other tools do not expose it directly.
 
 ## Features
 
@@ -33,15 +33,7 @@ Run the application from the project folder:
 python main.py
 ```
 
-Or, if you prefer an explicit interpreter:
-
-```bash
-python3 main.py
-```
-
 Then either drag a `.nfc` file into the main window or use the "Open .nfc" button. The app will attempt to find and display the UID in a human-friendly format. Use the "Copy UID" button to copy the result to your clipboard.
-
-> Note: the original README suggested `python3 -m main.py`. That form expects a module and is not required here; running `python main.py` is the intended usage.
 
 ## Parsing notes
 
